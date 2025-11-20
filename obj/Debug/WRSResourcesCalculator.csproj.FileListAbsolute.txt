@@ -1,0 +1,8 @@
+C:\Users\Ganymede\Documents\SelfPrograms\C#\WRSResourcesCalculator\bin\Debug\WRSResourcesCalculator.exe.config
+C:\Users\Ganymede\Documents\SelfPrograms\C#\WRSResourcesCalculator\bin\Debug\WRSResourcesCalculator.exe
+C:\Users\Ganymede\Documents\SelfPrograms\C#\WRSResourcesCalculator\bin\Debug\WRSResourcesCalculator.pdb
+C:\Users\Ganymede\Documents\SelfPrograms\C#\WRSResourcesCalculator\obj\Debug\WRSResourcesCalculator.csproj.AssemblyReference.cache
+C:\Users\Ganymede\Documents\SelfPrograms\C#\WRSResourcesCalculator\obj\Debug\WRSResourcesCalculator.csproj.CoreCompileInputs.cache
+C:\Users\Ganymede\Documents\SelfPrograms\C#\WRSResourcesCalculator\obj\Debug\WRSResourcesCalculator.exe
+C:\Users\Ganymede\Documents\SelfPrograms\C#\WRSResourcesCalculator\obj\Debug\WRSResourcesCalculator.pdb
+C:\Users\Ganymede\Documents\SelfPrograms\C#\WRSResourcesCalculator\obj\Debug\WRSResourcesCalculator.exe.config
